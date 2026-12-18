@@ -27,7 +27,7 @@ In the fifth fold, a programme with 12 students received 41 places under equal a
 
 ## Run the notebook
 
-**Google Colab.** Upload [AML_student_dropout.ipynb](AML_student_dropout.ipynb) to Colab. The saved outputs are included for review. Run all cells in order to reproduce the workflow. The first code cell downloads the public CSV from UCI. No Drive mount or private data file is required.
+**Google Colab.** Upload [AML_student_dropout.ipynb](AML_student_dropout.ipynb) to Colab. The saved outputs are included for review. And the first code cell downloads the public CSV from UCI. 
 
 **Local JupyterLab.** From this folder, use a Python 3.13 environment and run the following commands.
 
@@ -36,7 +36,7 @@ python -m pip install -r requirements.txt
 python -m jupyterlab AML_student_dropout.ipynb
 ```
 
-The notebook embeds all 16 charts. Three Colab figures are also included under `reports/figures/` for the project overview. Rerunning the plotting cells writes figures to that directory. The nested search in Section 6 is the most time-consuming step.
+The notebook embeds all 16 charts. Three Colab figures are also included under `reports/figures/` for the project overview. Rerunning the plotting cells writes figures to that directory. 
 
 The saved Colab run reports scikit-learn 1.6.1 and XGBoost 3.4.1. The [local dependency file](requirements.txt) describes a separate verification environment with scikit-learn 1.6.1 and XGBoost 3.1.3. Some cross-validation scores and tuning results differed between runs. The selected logistic regression model's mean AP to four decimal places and the screening counts above agreed.
 
